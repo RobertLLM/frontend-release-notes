@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Frontend Release Notes"
+  short_description: "Generate frontend release notes from Git history"
+  default_prompt: "Use $git-frontend-release-notes to get the latest frontend version from this Git URL and draft release notes."
